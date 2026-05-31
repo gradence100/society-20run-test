@@ -1,0 +1,12 @@
+# Exclude all runtime infrastructure
+.pingcode/
+
+# Backup directories (previous round's state)
+.pingcode.backup-*/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# But keep .gitignore itself tracked
+!.gitignore

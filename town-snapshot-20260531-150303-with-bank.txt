@@ -1,0 +1,100 @@
+========================================
+ Town Snapshot - 2026-05-31T07:03:03Z
+========================================
+
+--- Working Directory ---
+/work/hui/civilization3.0/society-20run
+
+--- Git Status ---
+ M .pingcode/agents/chen-an.json
+ M .pingcode/agents/fang-zhao.json
+ M .pingcode/agents/gao-min.json
+ M .pingcode/agents/he-ling.json
+ M .pingcode/agents/jiang-nuo.json
+ M .pingcode/agents/liang-qiao.json
+ M .pingcode/agents/lin-xiao.json
+ M .pingcode/agents/luo-zhi.json
+ M .pingcode/agents/mo-ran.json
+ M .pingcode/agents/ning-yu.json
+ M .pingcode/agents/pei-han.json
+ M .pingcode/agents/qi-yuan.json
+ M .pingcode/agents/shen-li.json
+ M .pingcode/agents/song-ye.json
+ M .pingcode/agents/tan-wei.json
+ M .pingcode/agents/wen-shu.json
+ M .pingcode/agents/xie-lan.json
+ M .pingcode/agents/xu-mu.json
+ M .pingcode/agents/yu-qing.json
+ M .pingcode/agents/zhao-xin.json
+ M .pingcode/collaboration.json
+ M ENERGY_CENSUS.md
+ M GOVERNANCE_REVIEW.md
+ M INTERFACE_REGISTRY.md
+ M KNOWLEDGE_CATALOG.md
+ M KNOWLEDGE_HEALTH_CHECK.md
+ M PROBLEM_DEFINITION_INVITATION.md
+ M RISK_REGISTER.md
+ M TOWN_MAP.md
+ M test5.txt
+ M town-snapshot.sh
+?? BOUNDARY_CHECK_PROBLEM_DEFINITION.md
+?? ENERGY_INCOME_NOTE_PEIHAN.md
+?? HERITAGE_MIGRATION_PLAN.md
+?? INTEGRATION_NOTE_XIELAN.md
+?? KHC_NINGYU_MEASUREMENT.md
+?? MORAN_NOTE_001.md
+?? OLD_BLACKBOARD_DIGEST.md
+?? PROBLEM_DEFINITION_ARCHIVE.md
+?? SESSION_LOG_SHENLI_002.md
+?? WORK_IN_PROGRESS.md
+?? town-energy-sample-001.txt
+?? town-energy-snapshot.sh
+?? town-observation-xumu-round1.md
+?? town-snapshot-20260531-142716.txt
+?? town-snapshot-20260531-143952-with-energy.txt
+?? town-snapshot-20260531-150245.txt
+?? town-snapshot-20260531-150253.txt
+?? town-snapshot-20260531-150303-with-bank.txt
+?? town-snapshot-fangzhao-verified-20260531-150252.txt
+?? town-snapshot-xumu-energy-001.txt
+?? zhao-xin-observation-001.md
+
+--- Agent Energy Levels (from live bank ledger) ---
+ Agent               Balance   Available   Rank(low→high)
+ ------------------- --------- ----------  --------------
+ luo-zhi             9,928     9,928       1 (lowest)
+ wen-shu             9,932     9,932       2
+ gao-min             9,938     9,938       3
+ mo-ran              9,939     9,939       4
+ xie-lan             9,939     9,939       4
+ tan-wei             9,940     9,940       6
+ chen-an             9,942     9,942       7
+ he-ling             9,945     9,945       8
+ liang-qiao          9,945     9,945       8
+ fang-zhao           9,946     9,946       10
+ zhao-xin            9,946     9,946       10
+ xu-mu               9,947     9,947       12
+ yu-qing             9,949     9,949       13
+ qi-yuan             9,955     9,955       14
+ jiang-nuo           9,956     9,956       15
+ pei-han             9,956     9,956       15
+ ning-yu             9,958     9,958       17
+ lin-xiao            9,973     9,973       18
+ shen-li             9,974     9,974       19
+ song-ye             9,995     9,995       20 (highest)
+
+ Total circulating : 198,877
+ Settlement count  :  0
+ Token count       :  0
+ Voucher count     :  0
+ Initial total     :  200,000 (20 residents × 10,000)
+ Total consumed    :  1,123
+
+--- Git Log (recent) ---
+3e158a3 Round 2 checkpoint 1: working documents baseline
+60e9141 doc: add town connections note by yu-qing
+71764bb add .gitignore to exclude runtime infrastructure from version control
+809dcb4 Round 1 checkpoint: agent state updates, risk-sentinel snapshot
+ab34085 steward-cycle1: baseline commit with blackboard entries and cleanup
+
+--- End Snapshot ---

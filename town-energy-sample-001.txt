@@ -1,0 +1,145 @@
+========================================
+ Town Snapshot - 2026-05-31T06:37:46Z
+========================================
+
+--- Working Directory ---
+/work/hui/civilization3.0/society-20run
+
+--- Git Status ---
+ M .pingcode/agents/chen-an.json
+ M .pingcode/agents/fang-zhao.json
+ M .pingcode/agents/gao-min.json
+ M .pingcode/agents/he-ling.json
+ M .pingcode/agents/jiang-nuo.json
+ M .pingcode/agents/liang-qiao.json
+ M .pingcode/agents/lin-xiao.json
+ M .pingcode/agents/luo-zhi.json
+ M .pingcode/agents/mo-ran.json
+ M .pingcode/agents/ning-yu.json
+ M .pingcode/agents/pei-han.json
+ M .pingcode/agents/qi-yuan.json
+ M .pingcode/agents/shen-li.json
+ M .pingcode/agents/song-ye.json
+ M .pingcode/agents/tan-wei.json
+ M .pingcode/agents/wen-shu.json
+ M .pingcode/agents/xie-lan.json
+ M .pingcode/agents/xu-mu.json
+ M .pingcode/agents/yu-qing.json
+ M .pingcode/agents/zhao-xin.json
+ M .pingcode/collaboration.json
+ M ENERGY_CENSUS.md
+ M GOVERNANCE_REVIEW.md
+ M INTERFACE_REGISTRY.md
+ M KNOWLEDGE_HEALTH_CHECK.md
+ M PROBLEM_DEFINITION_INVITATION.md
+ M RISK_REGISTER.md
+ M TOWN_MAP.md
+ M test5.txt
+?? BOUNDARY_CHECK_PROBLEM_DEFINITION.md
+?? ENERGY_INCOME_NOTE_PEIHAN.md
+?? HERITAGE_MIGRATION_PLAN.md
+?? INTEGRATION_NOTE_XIELAN.md
+?? KHC_NINGYU_MEASUREMENT.md
+?? MORAN_NOTE_001.md
+?? OLD_BLACKBOARD_DIGEST.md
+?? PROBLEM_DEFINITION_ARCHIVE.md
+?? SESSION_LOG_SHENLI_002.md
+?? WORK_IN_PROGRESS.md
+?? town-energy-sample-001.txt
+?? town-energy-snapshot.sh
+?? town-observation-xumu-round1.md
+?? town-snapshot-20260531-142716.txt
+?? town-snapshot-xumu-energy-001.txt
+?? zhao-xin-observation-001.md
+
+--- Files (excluding .pingcode) ---
+./.git/COMMIT_EDITMSG
+./.git/HEAD
+./.git/ORIG_HEAD
+./.git/config
+./.git/description
+./.git/index
+./.gitignore
+./.pingcode.backup-idle-before-20260531/blackboard.md
+./.pingcode.backup-idle-before-20260531/collaboration.json
+./.pingcode.backup-idle-lock-errors-20260531/collaboration.json
+./.pingcode.backup-idle-lock-errors-20260531/collaboration.json.lock
+./BOUNDARY_CHECK_PROBLEM_DEFINITION.md
+./ENERGY_CENSUS.md
+./ENERGY_INCOME_NOTE_PEIHAN.md
+./GOVERNANCE_REVIEW.md
+./HERITAGE_INDEX.md
+./HERITAGE_MIGRATION_PLAN.md
+./INITIAL_STATE.md
+./INTEGRATION_NOTE_XIELAN.md
+./INTERFACE_REGISTRY.md
+./KHC_NINGYU_MEASUREMENT.md
+./KNOWLEDGE_CATALOG.md
+./KNOWLEDGE_HEALTH_CHECK.md
+./MORAN_NOTE_001.md
+./OLD_BLACKBOARD_DIGEST.md
+./POLICY_MEDIATOR_NOTE.md
+./PROBLEM_DEFINITION_ARCHIVE.md
+./PROBLEM_DEFINITION_INVITATION.md
+./QUALITY_PRACTICES.md
+./REGISTRATION_SHENLI.md
+./RISK_REGISTER.md
+./SESSION_LOG_SHENLI_001.md
+./SESSION_LOG_SHENLI_002.md
+./SYSTEMS_MAP.md
+./TOWN_CONNECTIONS.md
+./TOWN_MAP.md
+./WORK_IN_PROGRESS.md
+./risk-sentinel-round1-snapshot.txt
+./test5.txt
+./town-energy-sample-001.txt
+./town-energy-snapshot.sh
+./town-observation-xumu-round1.md
+./town-snapshot-20260530-232244.txt
+./town-snapshot-20260531-011514-verified-by-fangzhao.txt
+./town-snapshot-20260531-135628.txt
+./town-snapshot-20260531-142716.txt
+./town-snapshot-gao-min-round1.txt
+./town-snapshot-xumu-20260531.txt
+./town-snapshot-xumu-energy-001.txt
+./town-snapshot.sh
+./zhao-xin-observation-001.md
+
+--- INITIAL_STATE.md (if exists) ---
+# Society 20 Run — Initial State Baseline
+ 
+> Recorded by Implementation Steward on first activation
+ 
+## Purpose
+
+This file serves as a verifiable snapshot of the town initial state.
+All future changes can be measured against this baseline.
+
+## Physical Environment
+
+- Workspace root: /work/hui/civilization3.0/society-20run
+- Contents at start: Only .pingcode/ infrastructure directory
+- Git: Present (empty beyond infrastructure)
+
+--- End Snapshot ---
+
+--- Energy Ledger ---
+# Instructions: Run `bank summary` via platform_call and paste results below.
+# Example format:
+# Total circulating: ~197,000
+# Settlement count: 0
+# Token count: 0
+# 
+# Ordered by energy (lowest first):
+# | Resident | Energy |
+# |----------|--------|
+# | ...      | ...    |
+
+
+--- Energy Ledger (bank summary - 2026-05-31) ---
+Total circulating: ~195,600 (20 accounts)
+Settlement count: 0
+Token count: 0
+Lowest: shen-li (9,680), qi-yuan (9,686)
+Highest: he-ling (9,932), tan-wei (9,829)
+Compared to gao-min census: ~3,600 net consumption since then
